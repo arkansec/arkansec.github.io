@@ -11,7 +11,7 @@ This file is guidance for AI coding agents (Claude, etc.) working in this repo. 
 ## Structure
 
 - `index.html` — homepage.
-- `policies.html` — policy pages (e.g. vendor/sponsor policy), same header/footer/theme as the homepage.
+- `policies.html` — policy pages (e.g. company/vendor/sponsor policy), same header/footer/theme as the homepage.
 - `assets/css/style.css` — shared styles (black/red theme, `agencyfbregular` font).
 - `assets/fonts/`, `assets/img/` — font and image assets.
 
